@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <title>5A2M Horizon Travel & Online Service</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, sans-serif;
+      background:#f7f9fc;
+      scroll-behavior:smooth;
+    }
+    header{
+      background:rgba(0,51,102,0.9);
+      color:#fff;
+      padding:15px 0;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+    .container{
+      width:85%;
+      margin:auto;
+    }
+    nav a{
+      color:#fff;
+      margin-right:15px;
+      text-decoration:none;
+      font-weight:bold;
+    }
+    nav a:hover{ text-decoration:underline; }
+
+    section{ padding:70px 0; }
+    h2{ color:#003366; }
+
+    /* HERO WITH BEACH BACKGROUND */
+    .hero{
+      background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+      background-size:cover;
+      background-position:center;
+      color:#fff;
+      text-align:center;
+      padding:120px 20px;
+    }
+    .hero h1{
+      font-size:42px;
+    }
+    .hero p{
+      font-size:20px;
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+    }
+    .service-box{
+      background:#fff;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+      text-align:center;
+      font-weight:bold;
+    }
+
+    .contact-box{
+      background:#fff;
+      padding:25px;
+      border-radius:10px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+      margin-bottom:30px;
+    }
+
+    .whatsapp-btn{
+      display:inline-block;
+      background:#25D366;
+      color:#fff;
+      padding:12px 25px;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:bold;
+      margin-top:10px;
+    }
+    .whatsapp-btn:hover{ background:#1ebe5d; }
+
+    .qr{ text-align:center; margin-top:15px; }
+
+    footer{
+      background:#003366;
+      color:#fff;
+      text-align:center;
+      padding:20px 0;
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container">
+    <h2>5A2M Horizon</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Huduma Zetu</a>
+      <a href="#contact">Mawasiliano</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HOME / HERO -->
+<section id="home" class="hero">
+  <div class="container">
+    <h1>5A2M Horizon Travel & Online Service</h1>
+    <p>
+      Safiri kwa uhakika, faraja na uzoefu wa kipekee 🌴✈️
+    </p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <h2>Huduma Zetu</h2>
+    <div class="services">
+      <div class="service-box">✈️ Tiketi za Ndege</div>
+      <div class="service-box">🏨 Hotel Booking</div>
+      <div class="service-box">🛂 Visa Assistance</div>
+      <div class="service-box">🌍 Safari za Kimataifa</div>
+      <div class="service-box">🗺️ Safari za Ndani</div>
+      <div class="service-box">🛡️ Travel Insurance</div>
+      <div class="service-box">⛴️ Tiketi za Boti / Meli</div>
+      <div class="service-box">🍽️ Huduma za Chakula</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <h2>Mawasiliano</h2>
+
+    <div class="contact-box">
+      <h3>📞 Mawasiliano ya Moja kwa Moja</h3>
+      <p>📧 Email: <a href="mailto:salmini44@gmail.com">salmini44@gmail.com</a></p>
+      <p>📞 Japan: <a href="tel:+817089697474">+81 708 969 7474</a></p>
+      <p>📞 Tanzania: <a href="tel:+255777172160">+255 777 172 160</a></p>
+    </div>
+
+    <div class="contact-box">
+      <h3>💬 WhatsApp</h3>
+      <a class="whatsapp-btn"
+         href="https://wa.me/817089697474"
+         target="_blank">
+        Chat WhatsApp Sasa
+      </a>
+
+      <div class="qr">
+        <p>Au scan QR Code:</p>
+        <img
+          src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://wa.me/817089697474"
+          alt="WhatsApp QR Code">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>
+    📧 salmini44@gmail.com |
+    💬 WhatsApp: +81 708 969 7474 |
+    📞 +255 777 172 160 <br>
+    &copy; 2026 5A2M Horizon Travel & Online Service
+  </p>
+</footer>
+
+</body>
+</html>
